@@ -1,0 +1,95 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Martha S.",
+      "age": 65,
+      "location": "San Diego, CA",
+      "bio": "Retired teacher loving history and culture.",
+      "travelStyle": "Relaxed",
+      "verified": true,
+      "bookedTripIds": [
+        "t2"
+      ]
+    },
+    {
+      "id": "u2",
+      "name": "Robert P.",
+      "age": 70,
+      "location": "Austin, TX",
+      "bio": "Active hiker looking for nature trips.",
+      "travelStyle": "Active",
+      "verified": true
+    }
+  ],
+  "trips": [
+    {
+      "id": "t1",
+      "creatorId": "u1",
+      "destination": "Florence, Italy",
+      "region": "Europe",
+      "dates": "Oct 10 - Oct 20, 2026",
+      "type": [
+        "Cultural",
+        "Food & Wine"
+      ],
+      "budget": "Medium ($2k-4k)",
+      "pace": "Moderate",
+      "seeking": "Female companion interested in art museums and food.",
+      "description": "Planning a 10-day trip to Florence. I have an apartment booked near the Duomo. Looking to share costs and enjoy dinners together. I love Opera and good wine! We will visit the Uffizi Gallery, Ponte Vecchio, and take a day trip to Tuscany.",
+      "imageUrl": "/images/florence.png"
+    },
+    {
+      "id": "t2",
+      "creatorId": "u2",
+      "destination": "Banff National Park, Canada",
+      "region": "North America",
+      "dates": "July 15 - July 22, 2026",
+      "type": [
+        "Nature",
+        "Active"
+      ],
+      "budget": "High ($4k+)",
+      "pace": "Active",
+      "seeking": "Active male or female companion for daily hikes.",
+      "description": "Staying at the Fairmont. Planning 4-6 hour hikes daily to see Lake Louise and Moraine Lake. Must be fit and love early mornings to catch the sunrise.",
+      "imageUrl": "/images/banff.png",
+      "participantIds": [
+        "u1"
+      ]
+    },
+    {
+      "id": "t3",
+      "creatorId": "u1",
+      "destination": "Kyoto & Tokyo, Japan",
+      "region": "Asia",
+      "dates": "Mar 20 - Apr 5, 2027",
+      "type": [
+        "Cultural",
+        "City Break"
+      ],
+      "budget": "High ($4k+)",
+      "pace": "Moderate",
+      "seeking": "Cultural enthusiast to explore temples and modern japan.",
+      "description": "Cherry blossom season! Starting in Kyoto to visit Kinkaku-ji and Fushimi Inari, then heading to Tokyo for shopping and food. Looking for someone who enjoys sushi and walking.",
+      "imageUrl": "/images/japan.png"
+    },
+    {
+      "id": "t4",
+      "creatorId": "u2",
+      "destination": "Cape Town, South Africa",
+      "region": "Africa",
+      "dates": "Jan 10 - Jan 24, 2027",
+      "type": [
+        "Nature",
+        "Cultural",
+        "Beach"
+      ],
+      "budget": "Medium ($2k-4k)",
+      "pace": "Relaxed",
+      "seeking": "Adventurous partner for a mix of city and nature.",
+      "description": "Two weeks in Cape Town. Cable car up Table Mountain, visit to Robben Island, and a drive down to Cape Point. Maybe a wine tour in Stellenbosch. Relaxed pace with good food.",
+      "imageUrl": "/images/capetown.png"
+    }
+  ]
+}
